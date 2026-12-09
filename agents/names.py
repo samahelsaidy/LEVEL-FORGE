@@ -1,0 +1,7 @@
+"""Canonical agent names (used as message addresses)."""
+GENERATOR = "Environment Generator Agent"
+ENEMY = "Enemy Placement Agent"
+PUZZLE = "Puzzle Agent"
+TESTER = "Tester Agent"
+OPTIMIZER = "Optimizer Agent"
+COORDINATOR = "Coordinator Agent"

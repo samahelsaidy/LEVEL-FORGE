@@ -1,0 +1,28 @@
+{
+  "_comment": "Sample configuration for LEVEL FORGE. Load it with: python main.py --config config/default_config.json",
+  "level": {
+    "width": 15,
+    "height": 15,
+    "difficulty": "easy",
+    "n_enemies": 1,
+    "n_puzzles": 1,
+    "n_objectives": 1,
+    "n_traps": -1,
+    "n_coins": -1,
+    "seed": 42,
+    "style": "auto"
+  },
+  "pipeline": {
+    "max_generations": 40,
+    "generations_per_round": 12,
+    "min_first_generations": 6,
+    "target_quality": 0.95,
+    "max_attempts": 3,
+    "sim_runs": 3,
+    "population_size": 24,
+    "mutation_rate": 0.15,
+    "crossover_rate": 0.8,
+    "elitism": 2,
+    "tournament_size": 3
+  }
+}

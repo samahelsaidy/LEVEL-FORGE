@@ -1,0 +1,140 @@
+{
+ "name": "initial_vs_optimized",
+ "description": "Initial level quality vs optimized level quality (full agent pipeline)",
+ "rows": [
+  {
+   "seed": 42,
+   "initial_quality": 80.11410917005686,
+   "final_quality": 98.70705773205384,
+   "initial_valid": true,
+   "final_valid": true,
+   "initial_issues": 1,
+   "final_issues": 0,
+   "generations": 1,
+   "messages": 21,
+   "time_s": 0.5356917060000228
+  },
+  {
+   "seed": 43,
+   "initial_quality": 73.60337717871515,
+   "final_quality": 94.87711995367252,
+   "initial_valid": true,
+   "final_valid": true,
+   "initial_issues": 1,
+   "final_issues": 0,
+   "generations": 25,
+   "messages": 93,
+   "time_s": 2.9755054330000235
+  },
+  {
+   "seed": 44,
+   "initial_quality": 91.54355909115148,
+   "final_quality": 98.35800598227,
+   "initial_valid": true,
+   "final_valid": true,
+   "initial_issues": 0,
+   "final_issues": 0,
+   "generations": 1,
+   "messages": 21,
+   "time_s": 0.49727185599999757
+  },
+  {
+   "seed": 45,
+   "initial_quality": 88.61782053924911,
+   "final_quality": 98.3044669755196,
+   "initial_valid": true,
+   "final_valid": true,
+   "initial_issues": 1,
+   "final_issues": 0,
+   "generations": 1,
+   "messages": 21,
+   "time_s": 0.41979183899996997
+  },
+  {
+   "seed": 46,
+   "initial_quality": 84.47050273591627,
+   "final_quality": 97.54186589461867,
+   "initial_valid": true,
+   "final_valid": true,
+   "initial_issues": 1,
+   "final_issues": 0,
+   "generations": 5,
+   "messages": 33,
+   "time_s": 0.9606579509999733
+  },
+  {
+   "seed": 47,
+   "initial_quality": 86.122260960516,
+   "final_quality": 99.21159616988955,
+   "initial_valid": true,
+   "final_valid": true,
+   "initial_issues": 1,
+   "final_issues": 0,
+   "generations": 1,
+   "messages": 21,
+   "time_s": 0.4341958059999911
+  },
+  {
+   "seed": 48,
+   "initial_quality": 79.47330979335156,
+   "final_quality": 99.2409510783285,
+   "initial_valid": true,
+   "final_valid": true,
+   "initial_issues": 1,
+   "final_issues": 0,
+   "generations": 4,
+   "messages": 30,
+   "time_s": 0.8097472590000052
+  },
+  {
+   "seed": 49,
+   "initial_quality": 82.0543322749501,
+   "final_quality": 98.29532355789901,
+   "initial_valid": true,
+   "final_valid": true,
+   "initial_issues": 0,
+   "final_issues": 0,
+   "generations": 1,
+   "messages": 21,
+   "time_s": 0.560030136000023
+  }
+ ],
+ "summary": [
+  {
+   "metric": "initial_quality",
+   "mean": 83.24990896798832,
+   "std": 5.314135430700018
+  },
+  {
+   "metric": "final_quality",
+   "mean": 98.06704841803146,
+   "std": 1.3106411904057587
+  },
+  {
+   "metric": "initial_issues",
+   "mean": 0.75,
+   "std": 0.4330127018922193
+  },
+  {
+   "metric": "final_issues",
+   "mean": 0.0,
+   "std": 0.0
+  },
+  {
+   "metric": "generations",
+   "mean": 4.875,
+   "std": 7.7530236037303535
+  },
+  {
+   "metric": "messages",
+   "mean": 32.625,
+   "std": 23.259070811191062
+  },
+  {
+   "metric": "time_s",
+   "mean": 0.8991114982500008,
+   "std": 0.8044877916818655
+  }
+ ],
+ "elapsed_s": 7.194734026999981
+}

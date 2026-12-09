@@ -1,0 +1,51 @@
+{
+ "config": {
+  "seeds": 8,
+  "base_seed": 42,
+  "size": 21,
+  "ga_generations": 25,
+  "population": 20,
+  "sim_runs": 2,
+  "population_sizes": [
+   8,
+   16,
+   32,
+   48
+  ],
+  "mutation_rates": [
+   0.02,
+   0.05,
+   0.15,
+   0.3,
+   0.5
+  ],
+  "timing_repeats": 20
+ },
+ "experiments": {
+  "random_vs_ga": {
+   "elapsed_s": 33.66519703800003,
+   "rows": 32
+  },
+  "pathfinding": {
+   "elapsed_s": 1.6481972739999833,
+   "rows": 144
+  },
+  "initial_vs_optimized": {
+   "elapsed_s": 7.194734026999981,
+   "rows": 8
+  },
+  "population_size": {
+   "elapsed_s": 89.07427413900001,
+   "rows": 32
+  },
+  "mutation_rate": {
+   "elapsed_s": 89.88053870400006,
+   "rows": 40
+  },
+  "difficulty": {
+   "elapsed_s": 52.13456071200005,
+   "rows": 24
+  }
+ },
+ "total_elapsed_s": 273.5975018940001
+}
