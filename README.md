@@ -293,19 +293,23 @@ Future improvements may include a Q-learning agent, more advanced enemy behavior
 LEVEL-FORGE/
 │
 ├── agents/          # Six autonomous agents
-├── algorithms/      # BFS, DFS, A*, Dijkstra, solver, validation
+├── algorithms/      # Graph algorithms, puzzle solver, validation
 ├── communication/  # MessageBus and message handling
 ├── generation/      # Procedural map generation
-├── optimization/    # Fitness and Genetic Algorithm
+├── optimization/    # Fitness function and Genetic Algorithm
 ├── game/            # Game engine, simulation, persistence
 ├── gui/             # PySide6 application interface
 ├── evaluation/      # Benchmark experiments and reports
 ├── tests/           # Automated tests
 ├── assets/          # Application assets
 ├── config/          # Configuration files
+├── docs/            # Documentation and screenshots
 ├── levels/          # Sample levels
 ├── results/         # Benchmark results and charts
+│
 ├── main.py
+├── app_config.py
 ├── requirements.txt
+├── pytest.ini
 └── README.md
 ```
