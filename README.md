@@ -231,7 +231,7 @@ python -m evaluation.make_report
 
 ## Testing
 
-The project includes **138 automated tests** covering:
+The project includes **166 automated tests** covering:
 
 - Graph algorithms and pathfinding.
 - Puzzle solving and level validation.
@@ -242,6 +242,15 @@ The project includes **138 automated tests** covering:
 - Procedural generation.
 - Benchmark experiments.
 - GUI navigation and gameplay workflows.
+- UI design, visual assets, theme consistency, and gameplay interface components.
+
+Run the complete test suite:
+
+```bash
+python -m pytest
+```
+
+**Latest local test run:** 166 passed in 103.54 seconds.
 
 GUI tests use Qt's offscreen platform. They do not replace testing the application on a real desktop environment.
 
